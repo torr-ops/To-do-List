@@ -8,7 +8,7 @@ PESO_PRIORIDAD = {"Alta": 1, "Media": 2, "Baja": 3}
 COLOR_PRIORIDAD = {
     "Alta": "#c62828",
     "Media": "#ef6c00",
-    "Baja": "#2e7d32",
+    "Baja": "#59ae5d",
 }
 
 
